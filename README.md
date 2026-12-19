@@ -92,6 +92,7 @@ This end-to-end B2B SaaS **Data Analytics** and **Business Intelligence** projec
 
 ## 👤 Author
 **Israel Nanevie**
+
 Data Analyst | Excel • SQL • Python • Power BI
 
 • 📧 Email: Israelnanevie1@gmail.com
