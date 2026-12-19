@@ -94,7 +94,7 @@ This end-to-end B2B SaaS **Data Analytics** and **Business Intelligence** projec
 
 **Israel Nanevie**
 Data Analyst | Excel • SQL • Python • Power BI
-• 📧 Email: Israelnanevie1@gmail.com
-• 🐙 GitHub: github.com/IsraelNanevie
-• 💼 LinkedIn: linkedin.com/in/israel-nanevie
+*• 📧 Email: Israelnanevie1@gmail.com
+*• 🐙 GitHub: github.com/IsraelNanevie
+*• 💼 LinkedIn: linkedin.com/in/israel-nanevie
 
