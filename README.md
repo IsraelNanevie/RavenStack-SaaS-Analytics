@@ -57,10 +57,10 @@ This end-to-end B2B SaaS **Data Analytics** and **Business Intelligence** projec
 ## 📈 Power BI Dashboard Preview
 
 ### Page 1: Executive Revenue & Retention Overview
-![Executive Revenue & Retention Overview](dashboard/page1_executive_overview.jpeg)
+![Executive Revenue & Retention Overview](docs/page1_executive_overview.png)
 
 ### Page 2: Churn Drivers & Product Adoption
-![Churn Drivers & Product Adoption](dashboard/page2_churn_adoption.jpeg)
+![Churn Drivers & Product Adoption](docs/page2_churn_adoption.png)
 
 ---
 
